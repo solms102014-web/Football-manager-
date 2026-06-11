@@ -1,0 +1,274 @@
+.coins{background:rgba(255,210,0,0.1);border:1px solid rgba(255,210,0,0.3);border-radius:20px;padding:7px 16px;font-size:0.82rem;font-weight:700;color:#FFD700;margin:10px 0;text-align:center;}
+.btns{display:flex;flex-direction:column;gap:8px;width:100%;max-width:360px;}
+.btn{padding:13px;border:2px solid;border-radius:12px;font-family:Rubik,sans-serif;font-size:0.88rem;font-weight:700;cursor:pointer;background:transparent;display:flex;align-items:center;justify-content:center;gap:7px;}
+.btn:active{opacity:0.75;}
+.g{border-color:#4CAF50;color:#4CAF50;}
+.b{border-color:#0088FF;color:#0088FF;}
+.r{border-color:#FF3333;color:#FF3333;}
+.p{border-color:#AA00FF;color:#AA00FF;}
+.y{border-color:#FFD700;color:#FFD700;}
+.t{border-color:#00FFAA;color:#00FFAA;}
+.o{border-color:#FF8800;color:#FF8800;}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%;max-width:360px;margin-top:10px;}
+.stat{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:10px;padding:8px;text-align:center;}
+.sv{font-size:1.1rem;font-weight:900;color:#FFD700;}
+.sl{font-size:0.6rem;color:#667;}
+.back{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:#aac;padding:6px 13px;border-radius:7px;cursor:pointer;font-family:Rubik,sans-serif;font-size:0.75rem;margin-bottom:10px;align-self:flex-start;}
+.stitle{font-family:"Bebas Neue",cursive;font-size:1.6rem;color:#FFD700;letter-spacing:2px;margin-bottom:10px;text-align:center;}
+.pf-row{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px;}
+.pf{padding:4px 9px;border-radius:12px;font-size:0.62rem;font-weight:700;cursor:pointer;border:1.5px solid rgba(255,255,255,0.1);color:#667;background:rgba(255,255,255,0.03);}
+.pf.on{border-color:#FFD700;color:#FFD700;background:rgba(255,210,0,0.1);}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.pack{border-radius:14px;padding:12px 8px;text-align:center;cursor:pointer;border:2px solid;}
+.pack:active{transform:scale(0.96);}
+.pi{font-size:2rem;margin-bottom:4px;}
+.pn{font-size:0.78rem;font-weight:700;margin-bottom:2px;}
+.pd{font-size:0.56rem;color:#aac;margin-bottom:4px;}
+.pp{font-size:0.78rem;font-weight:900;color:#FFD700;}
+.panim{font-size:6rem;text-align:center;cursor:pointer;padding:20px;animation:pp 0.5s ease infinite alternate;}
+@keyframes pp{from{transform:scale(1);}to{transform:scale(1.1);}}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;}
+.rc{border-radius:12px;padding:10px 5px;text-align:center;border:2px solid;opacity:0;transform:scale(0.5);transition:all 0.4s;}
+.rc.show{opacity:1;transform:scale(1);}
+.rr{font-family:"Bebas Neue",cursive;font-size:1.8rem;line-height:1;}
+.rf{font-size:1.5rem;margin:3px 0;}
+.rn{font-size:0.6rem;font-weight:700;line-height:1.2;}
+.rp{font-size:0.52rem;color:#aac;}
+.pitch{background:linear-gradient(180deg,#1a5a1a,#2a7a2a);border-radius:12px;padding:8px;margin-bottom:10px;position:relative;min-height:170px;}
+.pitch::before{content:"";position:absolute;inset:0;border-radius:12px;background:repeating-linear-gradient(0deg,transparent,transparent 30px,rgba(255,255,255,0.04) 30px,rgba(255,255,255,0.04) 31px);}
+.prow{display:flex;justify-content:center;gap:4px;margin-bottom:5px;position:relative;z-index:1;}
+.pp2{background:rgba(0,0,0,0.55);border:1.5px solid rgba(255,255,255,0.15);border-radius:9px;padding:5px 3px;text-align:center;min-width:48px;}
+.pp2 .pr2{font-family:"Bebas Neue",cursive;font-size:1rem;line-height:1;}
+.pp2 .pf2{font-size:1rem;}
+.pp2 .pn2{font-size:0.46rem;color:#aac;margin-top:1px;}
+.flt{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px;}
+.fb{padding:4px 8px;border-radius:10px;font-size:0.62rem;font-weight:700;cursor:pointer;border:1.5px solid rgba(255,255,255,0.1);color:#667;background:rgba(255,255,255,0.03);}
+.fb.on{border-color:#FFD700;color:#FFD700;background:rgba(255,210,0,0.1);}
+.prow2{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:9px;padding:8px;display:flex;align-items:center;gap:7px;margin-bottom:5px;}
+.prt{font-family:"Bebas Neue",cursive;font-size:1.3rem;width:30px;text-align:center;}
+.sb{background:rgba(255,255,255,0.04);border:1.5px solid rgba(255,255,255,0.1);border-radius:14px;padding:10px;text-align:center;margin-bottom:8px;}
+.snum{font-family:"Bebas Neue",cursive;font-size:2.8rem;color:#FFD700;letter-spacing:3px;}
+.mlog{background:rgba(255,255,255,0.03);border-radius:10px;padding:8px;overflow-y:auto;max-height:42vh;}
+.li{display:flex;gap:7px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.04);font-size:0.7rem;}
+.lm{color:#FFD700;font-weight:700;min-width:26px;}
+.lc{background:rgba(255,255,255,0.04);border:2px solid rgba(255,255,255,0.1);border-radius:12px;padding:12px;display:flex;align-items:center;gap:12px;cursor:pointer;margin-bottom:8px;}
+.lc.on{border-color:#FFD700;background:rgba(255,210,0,0.06);}
+.srow{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:0.78rem;}
+.tog{width:40px;height:22px;border-radius:11px;background:rgba(255,255,255,0.1);cursor:pointer;position:relative;border:none;transition:background 0.2s;}
+.tog.on{background:#00FF88;}
+.tog::after{content:"";position:absolute;width:16px;height:16px;background:#fff;border-radius:50%;top:3px;left:3px;transition:left 0.2s;}
+.tog.on::after{left:21px;}
+.cin{width:100%;background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.1);border-radius:9px;padding:10px;color:#fff;font-family:Rubik,sans-serif;font-size:0.85rem;margin-bottom:7px;text-align:center;letter-spacing:3px;}
+.br{color:#CD7F32;}.sr{color:#C0C0C0;}.gr{color:#FFD700;}.er{color:#AA00FF;}.lr{color:#FF3333;}.or{color:#00FFFF;}
+.bbg{background:rgba(80,40,10,0.3);border-color:rgba(180,120,60,0.5)!important;}
+.sbg{background:rgba(60,60,60,0.3);border-color:rgba(180,180,180,0.4)!important;}
+.gbg{background:rgba(80,60,0,0.3);border-color:rgba(255,210,0,0.5)!important;}
+.ebg{background:rgba(60,0,80,0.3);border-color:rgba(180,0,255,0.5)!important;}
+.lbg{background:rgba(80,0,0,0.3);border-color:rgba(255,0,0,0.6)!important;}
+.obg{background:rgba(0,20,40,0.4);border-color:rgba(0,200,255,0.7)!important;}
+#toast{position:fixed;bottom:55px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.95);border:1.5px solid #FFD700;color:#FFD700;padding:7px 18px;border-radius:18px;font-size:0.78rem;font-weight:700;z-index:999;opacity:0;transition:opacity 0.3s;white-space:nowrap;pointer-events:none;}
+#toast.show{opacity:1;}
+#modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:9999;align-items:center;justify-content:center;padding:20px;}
+#modal.show{display:flex;}
+.modal-box{background:#0d1520;border:2px solid #FF3333;border-radius:18px;padding:24px;width:100%;max-width:300px;text-align:center;}
+</style>
+</head>
+<body>
+
+<div class="screen active" id="homeScreen">
+  <div class="logo">FOOTBALL MANAGER PRO</div>
+  <div class="coins">💰 <span id="hC">1,000</span> &nbsp;|&nbsp; ⭐ <span id="hX">0</span> XP &nbsp;|&nbsp; עונה <span id="hS">1</span></div>
+  <div class="btns">
+    <button class="btn g" onclick="G('packScreen');bPacks()">📦 פתח חבילות (1050+)</button>
+    <button class="btn b" onclick="G('teamScreen');bTeam()">👥 הקבוצה שלי</button>
+    <button class="btn r" onclick="sMatch()">⚽ שחק משחק!</button>
+    <button class="btn t" onclick="G('calScreen');bCal()">📅 לוח שנה</button>
+    <button class="btn y" onclick="G('tableScreen');bTable()">📊 טבלת ליגה</button>
+    <button class="btn o" onclick="G('leagueScreen');bLeagues()">🏆 בחר ליגה וקבוצה</button>
+    <button class="btn b" onclick="G('trainingScreen');bTraining()">💪 אימון שחקנים</button>
+    <button class="btn b" onclick="G('marketScreen');bMarket()">🏪 שוק העברות</button>
+    <button class="btn t" onclick="G('cupScreen');bCup()">🥇 גביע המדינה</button>
+    <button class="btn p" onclick="G('settingsScreen');bSettings()">🔑 קודים / הגדרות</button>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="sv" id="hR">55</div><div class="sl">דירוג קבוצה</div></div>
+    <div class="stat"><div class="sv" id="hRec">0-0-0</div><div class="sl">מ-נ-ה</div></div>
+    <div class="stat"><div class="sv" id="hP">0</div><div class="sl">שחקנים</div></div>
+    <div class="stat"><div class="sv" id="hL">-</div><div class="sl">ליגה / קבוצה</div></div>
+  </div>
+</div>
+
+<div class="screen" id="packScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">📦 חנות חבילות</div>
+  <div style="text-align:center;font-size:0.8rem;color:#aac;margin-bottom:8px;">💰 <span id="pC">0</span></div>
+  <div class="pf-row" id="pFilters"></div>
+  <div class="pgrid" id="pGrid"></div>
+</div>
+
+<div class="screen" id="openScreen" style="align-items:center;justify-content:center;">
+  <div style="font-family:'Bebas Neue',cursive;font-size:1.8rem;color:#FFD700;margin-bottom:8px;text-align:center;" id="openT">📦 חבילה</div>
+  <div class="panim" id="pAnim" onclick="openPack()">📦</div>
+  <div style="color:#aac;font-size:0.8rem;margin-top:6px;" id="openH">לחץ לפתוח!</div>
+  <div class="rgrid" id="rGrid" style="display:none;width:100%;max-width:380px;"></div>
+  <button style="display:none;margin-top:14px;padding:12px 28px;background:linear-gradient(135deg,#FFD700,#FF8C00);border:none;border-radius:10px;color:#000;font-family:Rubik,sans-serif;font-size:0.9rem;font-weight:700;cursor:pointer;" id="doneBtn" onclick="G('homeScreen')">✅ סיום</button>
+</div>
+
+<div class="screen" id="teamScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">👥 הקבוצה שלי</div>
+  <div style="background:rgba(255,210,0,0.08);border:1px solid rgba(255,210,0,0.2);border-radius:10px;padding:8px;text-align:center;margin-bottom:10px;">
+    <div style="font-family:'Bebas Neue',cursive;font-size:2.5rem;color:#FFD700;line-height:1;" id="tR">55</div>
+    <div style="font-size:0.65rem;color:#aac;">דירוג קבוצה</div>
+  </div>
+  <div class="pitch" id="pitchEl"></div>
+  <div class="flt" id="tFilters"></div>
+  <div id="pList"></div>
+</div>
+
+<div class="screen" id="matchScreen">
+  <div class="sb">
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <div style="flex:1;text-align:center;"><div style="font-size:1.6rem;" id="myIcon">⚽</div><div style="font-size:0.65rem;font-weight:700;" id="mMy">שלי</div></div>
+      <div><div class="snum" id="mSc">0-0</div><div style="font-size:0.68rem;color:#aac;" id="mMin">דק 0</div></div>
+      <div style="flex:1;text-align:center;"><div style="font-size:1.6rem;" id="oppIcon">🤖</div><div style="font-size:0.65rem;font-weight:700;" id="mOpp">יריב</div></div>
+    </div>
+  </div>
+  <div style="background:linear-gradient(180deg,#1a5a1a,#2a7a2a);border-radius:12px;padding:6px;margin-bottom:8px;position:relative;min-height:160px;overflow:hidden;">
+    <div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.1);"></div>
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:55px;height:55px;border-radius:50%;border:1px solid rgba(255,255,255,0.1);"></div>
+    <div id="pitchP" style="position:relative;z-index:2;width:100%;height:160px;"></div>
+    <div id="ball" style="position:absolute;font-size:1.3rem;transition:left 0.4s,top 0.4s;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);">⚽</div>
+  </div>
+  <div class="mlog" id="mLog"></div>
+  <button style="display:none;width:100%;margin-top:8px;padding:13px;background:linear-gradient(135deg,#FFD700,#FF8C00);border:none;border-radius:11px;color:#000;font-family:Rubik,sans-serif;font-size:0.95rem;font-weight:900;cursor:pointer;" id="mEndBtn" onclick="endMatch()">סיום →</button>
+</div>
+
+<div class="screen" id="resultScreen" style="align-items:center;justify-content:center;text-align:center;">
+  <div style="font-size:4.5rem;margin-bottom:10px;animation:pp 0.6s ease infinite alternate;" id="rE">🏆</div>
+  <div style="font-family:'Bebas Neue',cursive;font-size:2.5rem;letter-spacing:2px;" id="rT">ניצחון!</div>
+  <div style="font-family:'Bebas Neue',cursive;font-size:4rem;color:#FFD700;" id="rSc">3-1</div>
+  <div style="color:#aac;margin-bottom:18px;" id="rTx">+200 מטבעות</div>
+  <div style="display:flex;flex-direction:column;gap:8px;width:100%;max-width:280px;">
+    <button class="btn r" onclick="sMatch()">⚽ עוד משחק</button>
+    <button class="btn g" onclick="G('packScreen');bPacks()">📦 פתח חבילה</button>
+    <button class="btn b" onclick="G('homeScreen')">🏠 בית</button>
+  </div>
+</div>
+
+<div class="screen" id="leagueScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">🏆 בחר ליגה</div>
+  <div id="lgList"></div>
+</div>
+
+<div class="screen" id="clubScreen">
+  <button class="back" onclick="G('leagueScreen');bLeagues()">← חזור</button>
+  <div class="stitle" id="clubT">בחר קבוצה</div>
+  <div id="clubList"></div>
+</div>
+
+<div class="screen" id="calScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">📅 לוח שנה</div>
+  <div id="calC"></div>
+</div>
+
+<div class="screen" id="tableScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">📊 טבלת ליגה</div>
+  <div id="tableC"></div>
+</div>
+
+<div class="screen" id="trainingScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">💪 אימון</div>
+  <div id="trainC"></div>
+</div>
+
+<div class="screen" id="marketScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">🏪 שוק העברות</div>
+  <div id="mktC"></div>
+</div>
+
+<div class="screen" id="cupScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">🥇 גביע המדינה</div>
+  <div id="cupC"></div>
+</div>
+
+<div class="screen" id="settingsScreen">
+  <button class="back" onclick="G('homeScreen')">← חזור</button>
+  <div class="stitle">הגדרות</div>
+  <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:12px;margin-bottom:10px;">
+    <div style="font-size:0.82rem;font-weight:700;color:#FFD700;margin-bottom:10px;">🔊 שמע</div>
+    <div class="srow"><div>🎵 מוזיקה</div><button class="tog" id="tMus" onclick="tS('music')"></button></div>
+    <div class="srow"><div>🔔 אפקטים</div><button class="tog on" id="tSfx" onclick="tS('sfx')"></button></div>
+    <div class="srow"><div>📳 רטט</div><button class="tog on" id="tVib" onclick="tS('vibrate')"></button></div>
+  </div>
+  <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:12px;margin-bottom:10px;">
+    <div style="font-size:0.82rem;font-weight:700;color:#FFD700;margin-bottom:10px;">🔑 קוד סודי</div>
+    <input class="cin" id="cIn" placeholder="הכנס קוד..."/>
+    <button class="btn p" style="width:100%;" onclick="useCode()">🚀 הפעל</button>
+  </div>
+  <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:12px;margin-bottom:10px;">
+    <div style="font-size:0.82rem;font-weight:700;color:#FFD700;margin-bottom:8px;">📊 סטטיסטיקות</div>
+    <div class="srow"><div>💰 מטבעות</div><div style="color:#FFD700;font-weight:700;" id="sC">0</div></div>
+    <div class="srow"><div>👥 שחקנים</div><div style="font-weight:700;" id="sP">0</div></div>
+    <div class="srow"><div>🏆 ניצחונות</div><div style="color:#00FF88;font-weight:700;" id="sW">0</div></div>
+    <button class="btn r" style="width:100%;margin-top:8px;" onclick="showModal()">🗑️ מחק משתמש</button>
+  </div>
+  <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:12px;">
+    <div style="font-size:0.82rem;font-weight:700;color:#FFD700;margin-bottom:8px;">🏆 לוח מובילים</div>
+    <div id="lbC"></div>
+  </div>
+</div>
+
+<div id="modal">
+  <div class="modal-box">
+    <div style="font-size:2.5rem;margin-bottom:10px;">⚠️</div>
+    <div style="font-size:1rem;font-weight:700;color:#FF3333;margin-bottom:8px;">מחיקת משתמש</div>
+    <div style="font-size:0.8rem;color:#aac;margin-bottom:16px;line-height:1.6;">ימחק את כל השחקנים, המטבעות והניצחונות לנצח!</div>
+    <button onclick="doReset()" style="width:100%;padding:12px;background:#FF3333;border:none;border-radius:10px;color:#fff;font-family:Rubik,sans-serif;font-size:0.9rem;font-weight:700;cursor:pointer;margin-bottom:8px;">🗑️ כן, מחק!</button>
+    <button onclick="document.getElementById('modal').classList.remove('show')" style="width:100%;padding:12px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:10px;color:#fff;font-family:Rubik,sans-serif;font-size:0.9rem;font-weight:700;cursor:pointer;">← ביטול</button>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+// ===== DATA =====
+var PL=[
+  {n:"Areola",p:"GK",c:"West Ham",r:67,nat:"FR",f:"🧤"},{n:"Flekken",p:"GK",c:"Brentford",r:65,nat:"DE",f:"🧤"},
+  {n:"Coady",p:"CB",c:"Leicester",r:66,nat:"GB",f:"💂"},{n:"Mings",p:"CB",c:"Aston Villa",r:65,nat:"GB",f:"💂"},
+  {n:"Trippier",p:"RB",c:"Newcastle",r:68,nat:"GB",f:"🛡"},{n:"McGinn",p:"CM",c:"Aston Villa",r:67,nat:"SC",f:"🎯"},
+  {n:"Lookman",p:"LW",c:"Atalanta",r:67,nat:"NG",f:"⚡"},{n:"Wood",p:"ST",c:"Newcastle",r:66,nat:"NZ",f:"⚽"},
+  {n:"Gakpo",p:"LW",c:"Liverpool",r:78,nat:"NL",f:"⚡"},{n:"Raphinha",p:"RW",c:"Barcelona",r:78,nat:"BR",f:"⚡"},
+  {n:"Pedri",p:"CM",c:"Barcelona",r:79,nat:"ES",f:"🎯"},{n:"Camavinga",p:"CM",c:"Real Madrid",r:76,nat:"FR",f:"🎯"},
+  {n:"Tchouameni",p:"CM",c:"Real Madrid",r:77,nat:"FR",f:"🎯"},{n:"Konate",p:"CB",c:"Liverpool",r:80,nat:"FR",f:"💂"},
+  {n:"Van Dijk",p:"CB",c:"Liverpool",r:88,nat:"NL",f:"💂"},{n:"Alisson",p:"GK",c:"Liverpool",r:88,nat:"BR",f:"🧤"},
+  {n:"Ederson",p:"GK",c:"Man City",r:87,nat:"BR",f:"🧤"},{n:"Salah",p:"RW",c:"Liverpool",r:87,nat:"EG",f:"⚡"},
+  {n:"De Bruyne",p:"CM",c:"Man City",r:91,nat:"BE",f:"🎯"},{n:"Lewandowski",p:"ST",c:"Barcelona",r:87,nat:"PL",f:"⚽"},
+  {n:"Vinicius",p:"LW",c:"Real Madrid",r:89,nat:"BR",f:"⚡"},{n:"Modric",p:"CM",c:"Real Madrid",r:84,nat:"HR",f:"🎯"},
+  {n:"Lautaro",p:"ST",c:"Inter",r:86,nat:"AR",f:"⚽"},{n:"Leao",p:"LW",c:"AC Milan",r:85,nat:"PT",f:"⚡"},
+  {n:"Kimmich",p:"RB",c:"Bayern",r:87,nat:"DE",f:"🛡"},{n:"Saka",p:"RW",c:"Arsenal",r:84,nat:"GB",f:"⚡"},
+  {n:"Haaland",p:"ST",c:"Man City",r:92,nat:"NO",f:"⚽"},{n:"Mbappe",p:"ST",c:"Real Madrid",r:91,nat:"FR",f:"⚡"},
+  {n:"Bellingham",p:"CM",c:"Real Madrid",r:88,nat:"GB",f:"🌟"},{n:"Rodri",p:"CM",c:"Man City",r:91,nat:"ES",f:"🎯"},
+  {n:"Messi",p:"ST",c:"Inter Miami",r:91,nat:"AR",f:"👑"},{n:"Ronaldo",p:"ST",c:"Al-Nassr",r:88,nat:"PT",f:"💪"},
+  {n:"Ronaldinho",p:"CAM",c:"Barcelona",r:98,nat:"BR",f:"😁"},{n:"Zidane",p:"CM",c:"Real Madrid",r:97,nat:"FR",f:"🧠"},
+  {n:"R9 Ronaldo",p:"ST",c:"Brazil",r:99,nat:"BR",f:"👾"},{n:"Messi GOAT",p:"ST",c:"Argentina",r:99,nat:"AR",f:"🐐"},
+  {n:"CR7 ICON",p:"ST",c:"Portugal",r:98,nat:"PT",f:"🦁"},{n:"Henry",p:"ST",c:"Arsenal",r:97,nat:"FR",f:"🏹"},
+  {n:"Maradona",p:"ST",c:"Argentina",r:99,nat:"AR",f:"👐"},{n:"Pele",p:"ST",c:"Santos",r:99,nat:"BR",f:"👑"},
+  {n:"Maldini",p:"CB",c:"AC Milan",r:98,nat:"IT",f:"🛡"},{n:"Beckham",p:"CM",c:"Man Utd",r:95,nat:"GB",f:"👔"},
+  {n:"Kaka",p:"CAM",c:"AC Milan",r:96,nat:"BR",f:"✝"},{n:"Iniesta",p:"CM",c:"Barcelona",r:96,nat:"ES",f:"🎨"},
+  {n:"Messi OMEGA",p:"ST",c:"OMEGA",r:99,nat:"AR",f:"🌈"},{n:"Haaland OMEGA",p:"ST",c:"OMEGA",r:99,nat:"NO",f:"🌈"},
+  {n:"R9 OMEGA",p:"ST",c:"OMEGA",r:99,nat:"BR",f:"🌈"},{n:"Maradona OMEGA",p:"ST",c:"OMEGA",r:99,nat:"AR",f:"🌈"},
+];
+
+var LEAGUES=[
+  {id:"pl",name:"Premier League",flag:"🏴󠁧󠁢󠁥󠁮󠁧󠁿",country:"אנגליה",
+   clubs:[{n:"Man City",f:"🔵",r:92},{n:"Arsenal",f:"🔴",r:88},{n:"Liverpool",f:"🔴",r:89},
+          {n:"Chelsea",f:"🔵",r:82},{n:"Tottenham",f:"⚪",r:81},{n:"Man United",f:"🔴",r:80},
+          {n:"Newcastle",f:"⚫",r:79},{n:"Aston Villa",f:"🦁",r:78},{n:"West Ham",f:"⚒",r:75},
+          {n:"Brighton",f:"🔵",r:74},{n:"Brentford",f:"🐝",r:72}
